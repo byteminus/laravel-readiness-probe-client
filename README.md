@@ -13,7 +13,7 @@ Other statuses, mismatched bodies, deadlines, and transport failures return erro
 
 ```toml
 [dependencies]
-laravel-readiness-probe-client = { git = "https://github.com/byteminus/laravel-readiness-probe-client", tag = "v0.1.0" }
+laravel-readiness-probe-client = { git = "https://github.com/byteminus/laravel-readiness-probe-client", tag = "v1.0.0" }
 ```
 
 ## Check a deployment endpoint
