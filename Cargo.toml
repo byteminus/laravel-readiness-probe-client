@@ -1,0 +1,19 @@
+[package]
+name = "laravel-readiness-probe-client"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Fixed-endpoint Laravel Rust readiness client"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-readiness-probe-client"
+keywords = ["laravel", "readiness", "health-check"]
+categories = ["web-programming::http-client"]
+
+[dependencies]
+futures-util = "0.3"
+http = "1"
+laravel = { package = "laravel-rust", version = "0.2", default-features = false }
+tokio = { version = "1", features = ["time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt", "time"] }
